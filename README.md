@@ -6,6 +6,8 @@
 
 https://ekkkeee.github.io/shoushi/
 
+首次部署后，请在仓库 [Settings → Pages](https://github.com/EKKkeeE/shoushi/settings/pages) 中将 Source 设为 **Deploy from a branch**，Branch 选 **gh-pages**，Folder 选 **/ (root)**。
+
 ## 本地开发
 
 ```bash
