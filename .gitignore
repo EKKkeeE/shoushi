@@ -1,0 +1,10 @@
+scripts/node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# Build / patch temp files
+_*.txt
+_*.bin
+_app_extracted.js
+_html_css_fragment.html
